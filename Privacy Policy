@@ -1,0 +1,44 @@
+# Privacy Policy
+
+**Last updated:** 1 декабря 2026
+
+This privacy policy describes how this application (“we”, “the App”) handles data obtained through the WHOOP API.
+
+## 1. What data we access
+
+With your explicit consent via OAuth, the App may access the following data from your WHOOP account:
+
+- Recovery data (recovery score, HRV, resting heart rate, etc.)
+- Sleep data
+- Cycles / Strain data
+- Workout data
+- Basic profile information (name, email)
+- Body measurements (height, weight, max heart rate)
+
+We only request the scopes that are necessary for the functionality of the App.
+
+## 2. How we use the data
+
+Data is used solely to provide the features of the App that you requested.  
+We do not sell your data. We do not use it for advertising or marketing.
+
+## 3. Data storage and security
+
+- Access and refresh tokens are stored securely on the server side.
+- We take reasonable technical and organizational measures to protect the data.
+- Data is not shared with third parties except as required by law or with your explicit consent.
+
+## 4. Your rights
+
+You can revoke the App’s access to your WHOOP data at any time:
+- In the WHOOP app / account settings, or
+- By calling the WHOOP API endpoint `DELETE /v2/user/access`.
+
+## 5. Contact
+
+If you have any questions about this privacy policy, contact us at:  
+**[your-email@example.com]**
+
+---
+
+This is a personal / development application integrating with WHOOP.
